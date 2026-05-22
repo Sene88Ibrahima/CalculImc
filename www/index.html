@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="msapplication-tap-highlight" content="no">
+    <meta name="viewport" content="initial-scale=1, width=device-width, viewport-fit=cover">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: gap:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+    <link rel="stylesheet" href="css/index.css">
+    <title>Calcul IMC</title>
+</head>
+<body>
+    <div class="app">
+        <h1>Calculateur d'IMC</h1>
+        <form id="imc-form">
+            <label for="taille">Taille (cm)</label>
+            <input type="number" id="taille" step="0.1" min="50" required placeholder="ex: 175">
+
+            <label for="poids">Poids (kg)</label>
+            <input type="number" id="poids" step="0.1" min="1" required placeholder="ex: 70">
+
+            <button type="submit">Calculer</button>
+        </form>
+
+        <div id="resultat" class="resultat hidden">
+            <div class="imc-valeur">
+                <span class="label">IMC</span>
+                <span id="imc-nombre">0</span>
+            </div>
+            <div id="imc-categorie" class="categorie"></div>
+            <div id="imc-message" class="message"></div>
+        </div>
+    </div>
+
+    <script src="cordova.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
